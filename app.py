@@ -6,8 +6,8 @@ import qrcode
 app = Flask(__name__)
 
 MENU = [
-    {"name": "Nutella Cheesecake", "description": "Creamy cheesecake with a rich Nutella finish.", "price": 150, "image": "nutella.jpg"},
-    {"name": "Biscoff Cheesecake", "description": "Smooth cheesecake with delicious Biscoff flavour.", "price": 150, "image": "biscoff.jpg"},
+    {"name": "Nutella Cheesecake", "description": "Creamy cheesecake with a rich Nutella finish.", "price": 120, "image": "nutella.jpg"},
+    {"name": "Biscoff Cheesecake", "description": "Smooth cheesecake with delicious Biscoff flavour.", "price": 120, "image": "biscoff.jpg"},
     {"name": "Chocolate Overload", "description": "A rich, chocolate-packed treat.", "price": 100, "image": "chocolate.jpg"},
 ]
 
