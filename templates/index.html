@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8eee2">
+  <title>Velvet Atelier | Dessert Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">V</div>
+    <h1>Velvet Atelier</h1>
+    <p>DESSERTS · CHEESECAKES · MORE</p>
+  </header>
+
+  <main class="container">
+    <div class="heading">
+      <span>♥</span>
+      <h2>Our Menu</h2>
+      <p>A little slice of happiness.</p>
+    </div>
+
+    <section class="menu">
+      {% for item in menu %}
+      <article class="item">
+        <img src="{{ url_for('static', filename=item.image) }}" alt="{{ item.name }}">
+        <div class="details">
+          <h3>{{ item.name }}</h3>
+          <p>{{ item.description }}</p>
+          <strong>₹{{ item.price }}</strong>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+
+    <p class="thanks">Fresh sweetness, made to make you smile ♡</p>
+  </main>
+
+  <footer>THANK YOU FOR VISITING VELVET ATELIER</footer>
+</body>
+</html>
